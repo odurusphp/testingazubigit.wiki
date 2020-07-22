@@ -1,0 +1,10 @@
+`<!DOCTYPE html>
+</html>
+    </head>
+        <title>emma_restaurant</title>
+    <head>
+    </body>    
+        <img src= "emma_restaurant.png" alt="Restaurant in Germany" width="200" height="80">
+    </body>
+<html>
+`
